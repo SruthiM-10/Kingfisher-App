@@ -20,3 +20,7 @@ jobs:
           git config --local user.name "github-actions[bot]"
           git commit --allow-empty -m "chore: keep-alive ping"
           git push
+
+      - name: Ping Streamlit App URL
+        run: |
+          curl -I https://kingfisher-app.streamlit.app/
